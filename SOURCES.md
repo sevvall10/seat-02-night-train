@@ -11,7 +11,7 @@ The following photographs are released under **CC0 1.0 Universal** and are loade
 
 ## Original / procedural assets
 
-- `images/film-grain.png` — local fine-grain overlay used consistently over evidence photographs.
+- `film-grain.png` — local fine-grain overlay used consistently over evidence photographs.
 - `js/textures3d.js` — procedural walnut, upholstery, wallpaper, carpet, wet-stone, rain-window and device materials authored for this project.
 - In-game ticket graphics, record plates, signs, icons and interface graphics are rendered locally in HTML, SVG or Canvas.
 

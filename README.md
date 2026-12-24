@@ -47,20 +47,16 @@ Atmospheric audio (rain, moving train wheels, floor-synced footsteps, door creak
 
 ## Visual assets and credits
 
-The 3D carriage materials and rain-window shader are generated procedurally in `js/textures3d.js`. The rigged character silhouette (`models/nora.glb`, also bundled in `js/nora_model_data.js` for `file://` compatibility) and the evidence photographs are CC0 1.0 Universal assets. Full credits and licence links are recorded in [`SOURCES.md`](SOURCES.md).
+The 3D carriage materials and rain-window shader are generated procedurally in `textures3d.js`. The rigged character silhouette (`models/nora.glb`, also bundled in `js/nora_model_data.js` for `file://` compatibility) and the evidence photographs are CC0 1.0 Universal assets. Full credits and licence links are recorded in [`SOURCES.md`](SOURCES.md).
 
 ## Project structure
 
-- `index.html` — page structure and approved library loading.
-- `css/style.css` — flat, desktop-first visual system and film-grain overlay.
-- `models/nora.glb` & `js/nora_model_data.js` — CC0 rigged character model.
-- `js/intro.js` — 3D platform, train interiors, collision solver, physical clues, and interactions.
-- `js/textures3d.js` — procedural wood, wallpaper, wet-stone, Pullman steel, and rain-glass materials.
-- `js/data.js` — Seat 02 narrative, passenger records, photographs, timeline, and three endings.
-- `js/audio.js` — Web Audio atmospheric train ambience, footsteps, and mechanical door effects.
-- `js/apps.js` — Messages, Photos, Records comparison, Timeline, and Original Log applications.
-- `js/os.js` — persistence, clue counter, tabbed workspace navigation, and endings.
-- `js/main.js` — train/laptop handoff, tension timer, and global controls.
+All files are stored in the repository root for the GitHub Pages deployment:
+
+- `index.html` — page structure and library loading.
+- `style.css` — visual system and film-grain overlay.
+- `wallpaper.svg` and `film-grain.png` — local visual assets.
+- `data.js`, `audio.js`, `os.js`, `apps.js`, `textures3d.js`, `nora_model_data.js`, `intro.js`, and `main.js` — game data, interactions, 3D world, atmosphere, and progression.
 - `SOURCES.md` — CC0 image and 3D model credits.
 
 ## Reflection

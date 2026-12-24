@@ -476,7 +476,7 @@ button {
   inset: 0;
   background:
     linear-gradient(180deg, rgba(13, 18, 24, 0.72) 0%, rgba(13, 18, 24, 0.94) 100%),
-    url('../images/wallpaper.svg') center / cover no-repeat;
+    url('wallpaper.svg') center / cover no-repeat;
   filter: blur(4px) saturate(0.85);
   transform: scale(1.03);
 }
@@ -620,7 +620,7 @@ button {
   background:
     radial-gradient(circle at 20% 15%, rgba(67, 110, 141, 0.16), transparent 46%),
     linear-gradient(180deg, rgba(13, 18, 24, 0.52) 0%, rgba(13, 18, 24, 0.74) 100%),
-    url('../images/wallpaper.svg') center / cover no-repeat;
+    url('wallpaper.svg') center / cover no-repeat;
 }
 
 .topbar {
@@ -3280,7 +3280,7 @@ button {
   content: '';
   position: absolute;
   inset: 0;
-  background-image: url('../images/film-grain.png');
+  background-image: url('film-grain.png');
   background-repeat: repeat;
   background-size: 260px 260px;
   opacity: 0.08;
@@ -4332,7 +4332,7 @@ button {
   position: absolute;
   inset: 0;
   z-index: 3;
-  background-image: url('../images/film-grain.png');
+  background-image: url('film-grain.png');
   background-repeat: repeat;
   opacity: .14;
   mix-blend-mode: soft-light;
@@ -4434,4 +4434,4 @@ button {
 .session-opening { background: rgba(3, 5, 8, .94) !important; }
 .session-opening-card { background: #10161c !important; }
 /* Grain stays on the evidence image only; it is not a UI glow or decoration. */
-.photo-frame::after { background-image: url('../images/film-grain.png') !important; }
+.photo-frame::after { background-image: url('film-grain.png') !important; }
